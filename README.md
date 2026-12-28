@@ -43,7 +43,9 @@ Single player / offline only. Made and tested on VODKA; other setups have differ
 ## Install
 1. Close the game and install s21carloader if you do not have it yet.
 2. Copy the `mods` folder of the download into your launcher's folder, let it merge and replace files when asked.
-3. In the launcher's Mods tab, check that `s21carloader` and `subbrz` are on, then start the game. The first start takes a little longer.
+3. In the launcher's Mods tab, check that `0-zvipeer-cars`, `s21carloader` and `subbrz` are on, then start the game. The first start takes a little longer.
+
+`0-zvipeer-cars.dll` finds your game folder and gets the cars that are on ready. All my cars share this one file. To update, copy the `mods` folder over the old one.
 
 | | |
 |---|---|
@@ -51,13 +53,9 @@ Single player / offline only. Made and tested on VODKA; other setups have differ
 | Name | `subbrz` |
 
 ## With my other cars
-The BRZ works together with my [Gol G4](https://github.com/dsvipeer/VW-Gol-G4-GTA6), [Constellation](https://github.com/dsvipeer/VW-Constellation-GTA6), [GT-R](https://github.com/dsvipeer/Nissan-GTR-R35-GTA6), [Mustang](https://github.com/dsvipeer/Ford-Mustang-Boss-302-GTA6) and [Fast and Furious Pack](https://github.com/dsvipeer/zVipeers-Fast-and-Furious-Pack-GTA6).
+This download holds only this car, and it works together with my other cars. Copy their `mods` folders in any order.
 
-The loader has no room for all of them at once, and then it loads none. These sets fit:
-- The BRZ with the Constellation, GT-R, Mustang and the whole Fast and Furious Pack
-- The BRZ with the Gol G4, Constellation, GT-R and Mustang
-
-The small folders with only a `dials.s21diff` in the download let those cars share the list of live dials with the BRZ. If you install one of them after the BRZ, copy the BRZ's `mods` folder once more.
+s21carloader has limited room: when not all cars that are on fit, the ones that fit are loaded and `mods/zvipeer-cars.log` names the rest. My [Gol G4](https://github.com/dsvipeer/VW-Gol-G4-GTA6) and the Golf Mk5 of my [Fast and Furious Pack](https://github.com/dsvipeer/zVipeers-Fast-and-Furious-Pack-GTA6) do not fit together.
 
 ## Optional engine sound (beta)
 Without it the car has the game's own engine sound. To use it, copy `brz_sound.dll` and `brz_sound.ini` from `optional-engine-sound` into the `mods` folder. The volume is in `brz_sound.ini`, from 0 to 100.
@@ -74,7 +72,9 @@ Key already used by another mod? Change it in `scripts/lib/subbrz_config.luau`. 
 ## Remove
 Sell the car first if you own it or parked it in a garage, and save. Otherwise that save can stop on a black screen until the car is put back. Then delete `mods/subbrz.dll` and the `mods/subbrz` folder, and `brz_sound.dll` and `brz_sound.ini` if you use the engine sound.
 
-Help with problems, and the instructions in Portuguese, are in [README.txt](README.txt).
+If you have no other car of mine, delete `mods/0-zvipeer-cars.dll` too.
+
+Does it not show up? `mods/zvipeer-cars.log` says why in plain words. More help, and the instructions in Portuguese, are in [README.txt](README.txt).
 
 ## Re-uploading
 Please do not re-upload this mod to other websites, in full or in part, and do not sell it or put it behind paid links. Share the link to this page instead. Videos and screenshots are welcome.
