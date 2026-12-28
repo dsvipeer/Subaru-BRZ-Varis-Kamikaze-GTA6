@@ -102,7 +102,8 @@ The optional engine sound is free software under the GPL-3.0 (see its folder); t
 notice is not about it.
 
 CREDITS
-Assetto Corsa
+Subaru BRZ tS Varis Kamikaze for Assetto Corsa by Daiki Naruse
+(car model from CSR Racing 2, converted by GM25; tow hook by Sanguine3DX)
 Engine sound: built on motorsport_mod by voidlab5 (GPL-3.0)
 
 
@@ -207,5 +208,6 @@ O som de motor opcional e software livre sob a GPL-3.0 (veja a pasta dele); este
 nao vale para ele.
 
 CREDITOS
-Assetto Corsa
+Subaru BRZ tS Varis Kamikaze para Assetto Corsa, de Daiki Naruse
+(modelo do carro de CSR Racing 2, convertido por GM25; gancho de reboque de Sanguine3DX)
 Som do motor: baseado no motorsport_mod, de voidlab5 (GPL-3.0)

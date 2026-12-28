@@ -84,6 +84,6 @@ The GTA VI conversion, texts, pictures and spawn menu are by zVipeer. The origin
 The optional engine sound is free software under the GPL-3.0 (see its folder); this notice is not about it.
 
 ## Credits
-Assetto Corsa
+Subaru BRZ tS Varis Kamikaze for Assetto Corsa by Daiki Naruse (car model from CSR Racing 2, converted by GM25; tow hook by Sanguine3DX)
 
 Engine sound: built on [motorsport_mod](https://github.com/voidlab5/motorsport_mod) by voidlab5 (GPL-3.0)
