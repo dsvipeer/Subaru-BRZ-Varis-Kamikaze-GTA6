@@ -1,0 +1,243 @@
+<Item>
+<recipeCombinations>
+<Item>
+<vehicleName>subbrz</vehicleName>
+<secondaryRecipes />
+</Item>
+<Item>
+<vehicleName>subbrz</vehicleName>
+<secondaryRecipes>
+<Item>GLOBAL_AMBIENT_STYLING_DEALERSHIP_UBERMACHT</Item>
+</secondaryRecipes>
+</Item>
+<Item>
+<vehicleName>subbrz</vehicleName>
+<secondaryRecipes>
+<Item>CARGO_CARS_THEME_BEACH_LG2_01</Item>
+</secondaryRecipes>
+</Item>
+<Item>
+<vehicleName>subbrz</vehicleName>
+<secondaryRecipes>
+<Item>GLOBAL_AMBIENT_STYLING_OCEANDRIVE</Item>
+</secondaryRecipes>
+</Item>
+<Item>
+<vehicleName>subbrz</vehicleName>
+<secondaryRecipes>
+<Item>GLOBAL_AMBIENT_STYLING_DEALERSHIP_FONTANA</Item>
+</secondaryRecipes>
+</Item>
+<Item>
+<vehicleName>subbrz</vehicleName>
+<secondaryRecipes>
+<Item>GLOBAL_MODSHOP_STYLING_RETRO</Item>
+</secondaryRecipes>
+</Item>
+</recipeCombinations>
+<tints>
+<sharedPalette content="short_array">
+1057
+</sharedPalette>
+<entries>
+<Item>
+<numEntries value="400" />
+<bitsPerIndex value="1" />
+<packedIndices content="short_array">
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+</packedIndices>
+<palette content="short_array" />
+</Item>
+<Item>
+<numEntries value="400" />
+<bitsPerIndex value="1" />
+<packedIndices content="short_array">
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+</packedIndices>
+<palette content="short_array" />
+</Item>
+<Item>
+<numEntries value="400" />
+<bitsPerIndex value="1" />
+<packedIndices content="short_array">
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+</packedIndices>
+<palette content="short_array" />
+</Item>
+<Item>
+<numEntries value="400" />
+<bitsPerIndex value="1" />
+<packedIndices content="short_array">
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+</packedIndices>
+<palette content="short_array" />
+</Item>
+<Item>
+<numEntries value="400" />
+<bitsPerIndex value="1" />
+<packedIndices content="short_array">
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+</packedIndices>
+<palette content="short_array" />
+</Item>
+<Item>
+<numEntries value="400" />
+<bitsPerIndex value="1" />
+<packedIndices content="short_array">
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+</packedIndices>
+<palette content="short_array" />
+</Item>
+</entries>
+</tints>
+</Item>

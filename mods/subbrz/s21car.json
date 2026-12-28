@@ -1,0 +1,135 @@
+{
+ "name": "subbrz",
+ "grafts": [
+  {
+   "file": "levels.rpf",
+   "archive": "0a33657a36c7a169",
+   "name": "5602ca8cb129d320",
+   "ty": 3,
+   "like": "2127a1db7a633867",
+   "h32": 3858931671,
+   "virt": 589840,
+   "path": "subbrz_hi.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "0a33657a36c7a169",
+   "name": "0c24859fcb55a01f",
+   "ty": 3,
+   "like": "9574f986d6545310",
+   "h32": 1325786542,
+   "virt": 720912,
+   "path": "subbrz_mid.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "0a33657a36c7a169",
+   "name": "9fc2c5e0d3dad54b",
+   "ty": 3,
+   "like": "321b763d05866bad",
+   "h32": 668778797,
+   "virt": 720912,
+   "path": "subbrz.zft"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "e8e91ac724adab4d",
+   "ty": 11,
+   "like": "a3c95358cf81af25",
+   "h32": 2122245032,
+   "virt": 196608,
+   "path": "vehicleinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "4be1c6a442f4c7aa",
+   "ty": 11,
+   "like": "119209716a933b6d",
+   "h32": 2627569265,
+   "virt": 17840,
+   "path": "handlinginfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "1b24a12d15a4aa42",
+   "ty": 11,
+   "like": "9134328fa4dc9ed0",
+   "h32": 1471042755,
+   "virt": 4096,
+   "path": "lights.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "2ae5890d3e09f4d2",
+   "ty": 11,
+   "like": "ccc242364c98893e",
+   "h32": 1661267735,
+   "virt": 45488,
+   "path": "hullinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "bde26988a949fdb3",
+   "ty": 11,
+   "like": "15ab2e23b208b9b6",
+   "h32": 3638286603,
+   "virt": 177280,
+   "path": "vehicleinfostr.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "732514e2a60502e6",
+   "name": "5602ca8cb129d320",
+   "ty": 17,
+   "like": "2127a1db7a633867",
+   "virt": 352,
+   "path": "rt_5602ca8cb129d320.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "732514e2a60502e6",
+   "name": "9fc2c5e0d3dad54b",
+   "ty": 17,
+   "like": "321b763d05866bad",
+   "virt": 208,
+   "path": "rt_9fc2c5e0d3dad54b.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "732514e2a60502e6",
+   "name": "0c24859fcb55a01f",
+   "ty": 17,
+   "like": "9574f986d6545310",
+   "virt": 544,
+   "path": "rt_0c24859fcb55a01f.s21diff"
+  },
+  {
+   "file": "data.rpf",
+   "name": "aa7997c3187b98b9",
+   "ty": 11,
+   "path": "dials.s21diff",
+   "from": "aa7997c3187b98b9"
+  }
+ ],
+ "register": "subbrz.s21reg",
+ "parts": [
+  {
+   "kind": "models",
+   "path": "subbrz.s21models"
+  },
+  {
+   "kind": "walk",
+   "path": "subbrz.s21walk"
+  },
+  {
+   "kind": "tints",
+   "path": "subbrz.s21tints"
+  }
+ ],
+ "patches": []
+}
